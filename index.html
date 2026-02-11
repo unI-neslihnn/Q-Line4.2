@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Q-Line HR Assessment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- START SCREEN -->
+      <div id="startScreen" class="card">
+        <h1>Q-Line HR Assessment</h1>
+        <p>Teknik yeterlilik sınavına hoş geldiniz.</p>
+        <button id="startBtn">Sınavı Başlat</button>
+      </div>
+
+      <!-- QUIZ SCREEN -->
+      <div id="quizScreen" class="card hidden">
+        <h2 id="questionText"></h2>
+
+        <div id="answers"></div>
+
+        <p class="progress">
+          Soru <span id="currentQ">1</span> / <span id="totalQ"></span>
+        </p>
+      </div>
+
+      <!-- RESULT SCREEN -->
+      <div id="resultScreen" class="card hidden">
+        <h2>Sınav Tamamlandı</h2>
+        <p id="scoreText"></p>
+        <button onclick="location.reload()">Tekrar Başlat</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
